@@ -1,0 +1,11 @@
+name: hofsteeexample
+title: HofsteeExample
+username: jillymackay
+account: jillymackay
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 01a28363-c2a7-403b-383a-d9c9e0462a8b
+appGuid:
+bundleId:
+url: https://connect.posit.cloud/jillymackay/content/01a28363-c2a7-403b-383a-d9c9e0462a8b
+version: 1
